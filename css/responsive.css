@@ -153,8 +153,8 @@
   }
 
   .stack-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    row-gap: 40px;
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 36px;
   }
 
   .contact-grid {
@@ -299,7 +299,6 @@
   }
 
   .stack-grid {
-    grid-template-columns: minmax(0, 1fr);
     row-gap: 32px;
   }
 
