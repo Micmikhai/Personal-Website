@@ -104,9 +104,9 @@
   }
 
   function render(post) {
-    document.title = post.title + ' — Ronald John S. Serrano';
+    document.title = post.title + ' — Micmikhai';
 
-    var description = post.description || 'An article by Ronald John S. Serrano.';
+    var description = post.description || 'An article by Micmikhai.';
     setMeta('name', 'description', description);
     setMeta('property', 'og:title', post.title);
     setMeta('property', 'og:description', description);
