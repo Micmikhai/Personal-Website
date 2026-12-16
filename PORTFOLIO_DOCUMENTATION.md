@@ -1,10 +1,10 @@
 # Portfolio Documentation
 
-**Project:** Ronald John S. Serrano — Personal Portfolio
+**Project:** Micmikhai — Personal Portfolio
 **Document type:** Main technical and product reference
 **Last verified:** 7 December 2026
 **Documentation home:** Obsidian vault — `Project Web/Portfolio Documentation.md`
-**Published mirror:** GitHub — `PORTFOLIO_DOCUMENTATION.md` at the repository root of `ronjserrano/Personal-Website` (local workspace path `portfolio/PORTFOLIO_DOCUMENTATION.md`)
+**Published mirror:** GitHub — `PORTFOLIO_DOCUMENTATION.md` at the repository root of `micmikhai/Personal-Website` (local workspace path `portfolio/PORTFOLIO_DOCUMENTATION.md`)
 **Source of truth:** the code in this repository and the companion API repository, plus the live deployments.
 
 This document is written so that a developer or an AI coding agent can understand the project, run it, modify it safely, and continue the roadmap without access to prior conversation history. Every statement below is based on the current implementation or on decisions that are already reflected in the code. Where something is proposed rather than built, it is labelled as such.
@@ -18,7 +18,7 @@ This document is written so that a developer or an AI coding agent can understan
 | Vault root | `C:\Users\Administrator\Desktop\OpenCode\Obsidian's Note\Micmikhai's Expedition` |
 | Obsidian folder for project notes | `Project Web/` |
 | This document in the vault | `Project Web/Portfolio Documentation.md` |
-| This document on GitHub | `PORTFOLIO_DOCUMENTATION.md` at the root of `ronjserrano/Personal-Website` |
+| This document on GitHub | `PORTFOLIO_DOCUMENTATION.md` at the root of `micmikhai/Personal-Website` |
 
 When asked to create or update a project document:
 
@@ -68,7 +68,7 @@ The full procedure, including the PowerShell sync command, is in [Section 9.12](
 
 ## 1.1 What this project is
 
-A personal portfolio website for **Ronald John S. Serrano**, an aspiring Generative AI engineer based in the Philippines. The public site is a static, monochrome, editorial-style site built with plain HTML, CSS, and JavaScript. It presents:
+A personal portfolio website for **Micmikhai**, an aspiring AI developer based in the Philippines. The public site is a static, monochrome, editorial-style site built with plain HTML, CSS, and JavaScript. It presents:
 
 - who he is and what he is learning,
 - a small set of projects,
@@ -106,12 +106,12 @@ The guiding principle is **depth over volume**: a small set of well-understood p
 
 | Layer | URL | Host |
 | --- | --- | --- |
-| Public portfolio | `https://ronjserrano.github.io/Personal-Website/` | GitHub Pages |
+| Public portfolio | `https://micmikhai.github.io/Personal-Website/` | GitHub Pages |
 | Blog API | `https://personal-website-api-2cfd.onrender.com` | Render (free web service) |
 | Admin dashboard (Blog + Projects) | `https://personal-website-api-2cfd.onrender.com/admin/` | Render, served by the API |
 | Health check | `https://personal-website-api-2cfd.onrender.com/api/health` | Render |
-| Example article | `https://ronjserrano.github.io/Personal-Website/post.html?slug=ai-advancement` | GitHub Pages |
-| Example project | `https://ronjserrano.github.io/Personal-Website/project.html?slug=<slug>` | GitHub Pages |
+| Example article | `https://micmikhai.github.io/Personal-Website/post.html?slug=ai-advancement` | GitHub Pages |
+| Example project | `https://micmikhai.github.io/Personal-Website/project.html?slug=<slug>` | GitHub Pages |
 
 There is **no custom domain**. The site lives on the GitHub Pages project URL.
 
@@ -119,8 +119,8 @@ There is **no custom domain**. The site lives on the GitHub Pages project URL.
 
 | Repository | Visibility | Role |
 | --- | --- | --- |
-| `ronjserrano/Personal-Website` | Public | Static site, source templates, build script, public blog and project rendering |
-| `ronjserrano/Personal-Website-API` | Private | Express API, Supabase schema and project migrations, admin dashboard, tests, Render blueprint |
+| `micmikhai/Personal-Website` | Public | Static site, source templates, build script, public blog and project rendering |
+| `micmikhai/Personal-Website-API` | Private | Express API, Supabase schema and project migrations, admin dashboard, tests, Render blueprint |
 
 Local layout:
 
@@ -171,7 +171,7 @@ These are established decisions, not suggestions. Changing any of them requires 
 
 ## 2.1 Identity
 
-The site presents **Ronald John S. Serrano** as an **aspiring Generative AI engineer** working in the space where language models become systems: retrieval, agents, evaluation, and AI-based integrations.
+The site presents **Micmikhai** as an **aspiring AI developer** working in the space where language models become systems: retrieval, agents, evaluation, and AI-based integrations.
 
 Primary identity statements, taken verbatim from the implementation:
 
@@ -199,7 +199,7 @@ Focus listed on the site: `AI Integration · AI-Powered Development`. Interests:
 
 | Element | What it communicates |
 | --- | --- |
-| Hero headline | Clear role: aspiring Generative AI engineer |
+| Hero headline | Clear role: aspiring AI developer |
 | Eyebrow "Portfolio 2026" + status dot | Current, active, maintained |
 | Profile card ("Profile / 001") | A technical identity card: location, focus, status, core technologies (Python, LLMs, RAG, AI Agents) |
 | Profile facts | "Based in Philippines", "Focus: Generative AI", "Status: Currently Learning" |
@@ -628,7 +628,7 @@ The admin dashboard is served by the API itself, not by GitHub Pages, and calls 
 **Implemented.**
 
 - Sticky translucent header with backdrop blur and a 1px bottom rule.
-- Brand: `RJ` monogram + full name; on mobile only the monogram remains.
+- Brand: `MM` monogram + handle name; on mobile only the monogram remains.
 - Primary navigation: Home, About, Projects, Research Radar, Blog, Contact. Tech Stack and Learning Journey are sections without nav links.
 - Theme toggle (dark/light), persisted in `localStorage["theme"]`, initialised before paint.
 - Mobile drawer below 920px with numbered items, scroll lock, Escape handling, and auto-close on navigation.
@@ -711,7 +711,7 @@ The admin dashboard is served by the API itself, not by GitHub Pages, and calls 
 - On load, shows "Loading article…"; after 6 seconds shows "Waking the blog service…" if still pending.
 - Fetches `GET {apiBase}/api/posts/:slug`.
 - On success:
-  - sets `document.title` to `"<title> — Ronald John S. Serrano"`,
+  - sets `document.title` to `"<title> — Micmikhai"`,
   - updates meta description and `og:title` / `og:description`,
   - sets a canonical URL (`origin + pathname + ?slug=`) for http/https only,
   - renders category, full date, and reading time,
@@ -1468,7 +1468,7 @@ HOST=0.0.0.0
 TRUST_PROXY=1
 SUPABASE_URL=<secret>
 SUPABASE_ANON_KEY=<publishable key>
-PUBLIC_ORIGIN=https://ronjserrano.github.io,http://localhost:8000
+PUBLIC_ORIGIN=https://micmikhai.github.io,http://localhost:8000
 ```
 
 ## 10.3 Supabase setup
@@ -1496,9 +1496,9 @@ The base schema is idempotent and can be re-run.
 
 ## 10.5 GitHub Pages
 
-- Repo: `ronjserrano/Personal-Website`
+- Repo: `micmikhai/Personal-Website`
 - Settings → Pages → Deploy from a branch → `main` → `/ (root)`
-- Published at `https://ronjserrano.github.io/Personal-Website/`
+- Published at `https://micmikhai.github.io/Personal-Website/`
 - Any push to `main` republishes within roughly a minute.
 
 ## 10.6 Admin usage
@@ -1576,7 +1576,7 @@ cd Personal-Website-API && npm test
 
 These are current, factual limitations — not bugs that are being hidden.
 
-1. **Article and project metadata are client-rendered.** Title, description, OG tags, and canonical are set by JavaScript after the API responds. Crawlers and social scrapers that do not execute JavaScript see the generic `Article — Ronald John S. Serrano` or `Project — Ronald John S. Serrano` tags. Fixing this requires pre-rendering or server-side rendering.
+1. **Article and project metadata are client-rendered.** Title, description, OG tags, and canonical are set by JavaScript after the API responds. Crawlers and social scrapers that do not execute JavaScript see the generic `Article — Micmikhai` or `Project — Micmikhai` tags. Fixing this requires pre-rendering or server-side rendering.
 2. **Render cold starts.** Free instances sleep after inactivity; the first request can take 30–60 seconds. The UI handles it with a waking message but cannot remove the delay.
 3. **No custom domain.** The canonical site URL is the GitHub Pages project path.
 4. **No `robots.txt`, `sitemap.xml`, or RSS feed.** The site has no discovery aids beyond page metadata.

@@ -261,9 +261,9 @@
   }
 
   function render(project) {
-    document.title = project.title + ' — Ronald John S. Serrano';
+    document.title = project.title + ' — Micmikhai';
 
-    var description = project.summary || 'A project by Ronald John S. Serrano.';
+    var description = project.summary || 'A project by Micmikhai.';
     setMeta('name', 'description', description);
     setMeta('property', 'og:title', project.title);
     setMeta('property', 'og:description', description);

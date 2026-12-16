@@ -1,6 +1,6 @@
 # Personal Website
 
-Portfolio of Ronald John S. Serrano — a static, monochrome site built with plain HTML, CSS, and JavaScript. No frameworks and no runtime dependencies.
+Portfolio of Micmikhai — a static, monochrome site built with plain HTML, CSS, and JavaScript. No frameworks and no runtime dependencies.
 
 The blog is powered by a separate private API (Express + Supabase); this repo only renders what the API publishes.
 
