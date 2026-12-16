@@ -24,7 +24,7 @@
   font-family: var(--font-mono);
   font-size: 9px;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
+  text-transform: none;
 }
 
 .section-index::after {
