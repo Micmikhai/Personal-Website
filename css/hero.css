@@ -141,7 +141,7 @@
 .profile-card {
   position: relative;
   width: 100%;
-  max-width: 500px;
+  max-width: 440px;
   border: 1px solid var(--line-strong);
   border-radius: var(--radius-lg);
   background: var(--surface);
@@ -176,12 +176,91 @@
   content: "";
   position: absolute;
   inset: 0;
+  z-index: 0;
   background-image:
-    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
-    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
-  background-size: 40px 40px;
-  -webkit-mask-image: radial-gradient(ellipse 78% 78% at 50% 50%, #000 30%, transparent 100%);
-  mask-image: radial-gradient(ellipse 78% 78% at 50% 50%, #000 30%, transparent 100%);
+    radial-gradient(14px 14px at 22% 22%, var(--star-glow) 0%, transparent 70%),
+    radial-gradient(14px 14px at 61% 13%, var(--star-glow) 0%, transparent 70%),
+    radial-gradient(14px 14px at 84% 26%, var(--star-glow) 0%, transparent 70%),
+    radial-gradient(14px 14px at 34% 49%, var(--star-glow) 0%, transparent 70%),
+    radial-gradient(14px 14px at 71% 45%, var(--star-glow) 0%, transparent 70%),
+    radial-gradient(14px 14px at 12% 72%, var(--star-glow) 0%, transparent 70%),
+    radial-gradient(14px 14px at 55% 72%, var(--star-glow) 0%, transparent 70%),
+    radial-gradient(14px 14px at 88% 86%, var(--star-glow) 0%, transparent 70%),
+    radial-gradient(2.8px 2.8px at 22% 22%, var(--star-bright) 40%, transparent 46%),
+    radial-gradient(2.8px 2.8px at 61% 13%, var(--star-bright) 40%, transparent 46%),
+    radial-gradient(2.8px 2.8px at 84% 26%, var(--star-bright) 40%, transparent 46%),
+    radial-gradient(2.8px 2.8px at 34% 49%, var(--star-bright) 40%, transparent 46%),
+    radial-gradient(2.8px 2.8px at 71% 45%, var(--star-bright) 40%, transparent 46%),
+    radial-gradient(2.8px 2.8px at 12% 72%, var(--star-bright) 40%, transparent 46%),
+    radial-gradient(2.8px 2.8px at 55% 72%, var(--star-bright) 40%, transparent 46%),
+    radial-gradient(2.8px 2.8px at 88% 86%, var(--star-bright) 40%, transparent 46%),
+    radial-gradient(2.2px 2.2px at 14% 15%, var(--star-mid) 45%, transparent 51%),
+    radial-gradient(2.2px 2.2px at 27% 9%, var(--star-mid) 45%, transparent 51%),
+    radial-gradient(2.2px 2.2px at 40% 18%, var(--star-mid) 45%, transparent 51%),
+    radial-gradient(2.2px 2.2px at 54% 8%, var(--star-mid) 45%, transparent 51%),
+    radial-gradient(2.2px 2.2px at 66% 17%, var(--star-mid) 45%, transparent 51%),
+    radial-gradient(2.2px 2.2px at 79% 10%, var(--star-mid) 45%, transparent 51%),
+    radial-gradient(2.2px 2.2px at 91% 20%, var(--star-mid) 45%, transparent 51%),
+    radial-gradient(2.2px 2.2px at 8% 36%, var(--star-mid) 45%, transparent 51%),
+    radial-gradient(2.2px 2.2px at 20% 40%, var(--star-mid) 45%, transparent 51%),
+    radial-gradient(2.2px 2.2px at 35% 34%, var(--star-mid) 45%, transparent 51%),
+    radial-gradient(2.2px 2.2px at 49% 38%, var(--star-mid) 45%, transparent 51%),
+    radial-gradient(2.2px 2.2px at 62% 33%, var(--star-mid) 45%, transparent 51%),
+    radial-gradient(2.2px 2.2px at 74% 40%, var(--star-mid) 45%, transparent 51%),
+    radial-gradient(2.2px 2.2px at 87% 37%, var(--star-mid) 45%, transparent 51%),
+    radial-gradient(2.2px 2.2px at 11% 59%, var(--star-mid) 45%, transparent 51%),
+    radial-gradient(2.2px 2.2px at 24% 62%, var(--star-mid) 45%, transparent 51%),
+    radial-gradient(2.2px 2.2px at 38% 56%, var(--star-mid) 45%, transparent 51%),
+    radial-gradient(2.2px 2.2px at 52% 61%, var(--star-mid) 45%, transparent 51%),
+    radial-gradient(2.2px 2.2px at 66% 57%, var(--star-mid) 45%, transparent 51%),
+    radial-gradient(2.2px 2.2px at 79% 62%, var(--star-mid) 45%, transparent 51%),
+    radial-gradient(2.2px 2.2px at 90% 58%, var(--star-mid) 45%, transparent 51%),
+    radial-gradient(2.2px 2.2px at 17% 80%, var(--star-mid) 45%, transparent 51%),
+    radial-gradient(2.2px 2.2px at 31% 79%, var(--star-mid) 45%, transparent 51%),
+    radial-gradient(2.2px 2.2px at 45% 83%, var(--star-mid) 45%, transparent 51%),
+    radial-gradient(2.2px 2.2px at 59% 79%, var(--star-mid) 45%, transparent 51%),
+    radial-gradient(2.2px 2.2px at 72% 82%, var(--star-mid) 45%, transparent 51%),
+    radial-gradient(2.2px 2.2px at 84% 78%, var(--star-mid) 45%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 6% 10%, var(--star-dim) 45%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 18% 6%, var(--star-dim) 45%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 31% 14%, var(--star-dim) 45%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 44% 5%, var(--star-dim) 45%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 57% 11%, var(--star-dim) 45%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 69% 7%, var(--star-dim) 45%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 82% 15%, var(--star-dim) 45%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 94% 9%, var(--star-dim) 45%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 10% 28%, var(--star-dim) 45%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 23% 34%, var(--star-dim) 45%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 37% 25%, var(--star-dim) 45%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 51% 31%, var(--star-dim) 45%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 63% 22%, var(--star-dim) 45%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 76% 28%, var(--star-dim) 45%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 89% 33%, var(--star-dim) 45%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 96% 24%, var(--star-dim) 45%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 5% 47%, var(--star-dim) 45%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 16% 52%, var(--star-dim) 45%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 29% 44%, var(--star-dim) 45%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 42% 55%, var(--star-dim) 45%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 55% 47%, var(--star-dim) 45%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 68% 51%, var(--star-dim) 45%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 80% 46%, var(--star-dim) 45%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 92% 53%, var(--star-dim) 45%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 9% 68%, var(--star-dim) 45%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 21% 74%, var(--star-dim) 45%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 34% 66%, var(--star-dim) 45%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 47% 73%, var(--star-dim) 45%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 60% 65%, var(--star-dim) 45%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 73% 72%, var(--star-dim) 45%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 86% 68%, var(--star-dim) 45%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 95% 76%, var(--star-dim) 45%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 13% 88%, var(--star-dim) 45%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 26% 92%, var(--star-dim) 45%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 39% 85%, var(--star-dim) 45%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 52% 94%, var(--star-dim) 45%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 65% 87%, var(--star-dim) 45%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 77% 93%, var(--star-dim) 45%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 90% 88%, var(--star-dim) 45%, transparent 51%);
+  pointer-events: none;
 }
 
 .ring {
