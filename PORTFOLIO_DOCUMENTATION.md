@@ -177,8 +177,6 @@ Primary identity statements, taken verbatim from the implementation:
 
 - Hero: "Aspiring **Generative AI** Engineer."
 - Hero intro: "I build small, deliberate systems with language models, retrieval, and agents — and document the process as I learn. Based in the Philippines, focused on what comes next."
-- Profile badge: "Agentic engineering"
-- Orbit caption: "GENERATIVE AI ENGINEER · ASPIRING ·"
 - About: "Curious about how language models think, retrieve, and act."
 - About body: focuses on Agentic Engineering and AI-based integrations, directing AI agents through the heavy lifting, catching flaws, and shipping projects understood end to end.
 
@@ -311,7 +309,7 @@ Vertical rhythm is driven by `margin-top` scales on article content (`1.15em` be
 
 - **Indexed labels:** `About / 002`, `Projects / 003`, … `Contact / 008`; nav items number themselves `01`–`06` in the mobile drawer.
 - **Status dot:** a small filled circle with a soft halo, used in the eyebrow, profile card, and project tags.
-- **Profile instrument:** a square stage with a masked 40px grid, three concentric rings (dashed/solid/dashed), four `+` crosshairs, an orbit dot, a circular portrait, curved SVG text around it, four floating tech pills, a three-cell facts strip, and a rotated "Agentic engineering" badge.
+- **Profile instrument:** a square stage with a masked 40px grid, three concentric rings (dashed/solid/dashed), four `+` crosshairs, an orbit dot, a circular portrait, and a three-cell facts strip.
 - **Rules instead of boxes:** most sections use 1px top/bottom borders rather than card containers. Cards are reserved for the project and the profile.
 - **Arrows:** `↗` for outbound/engagement, `↑` for back to top and collapsing a list, `↓` for expanding a list, `←` on article and project back links.
 
