@@ -18,7 +18,10 @@
   --faint: #8a8882;
   --line: rgba(242, 240, 234, 0.12);
   --line-strong: rgba(242, 240, 234, 0.24);
-  --grid-line: rgba(242, 240, 234, 0.055);
+  --star-dim: rgba(242, 240, 234, 0.4);
+  --star-mid: rgba(242, 240, 234, 0.72);
+  --star-bright: #fffdf7;
+  --star-glow: rgba(242, 240, 234, 0.2);
   --dot-halo: rgba(242, 240, 234, 0.14);
   --invert-bg: #f2f0ea;
   --invert-text: #080808;
@@ -48,7 +51,10 @@
   --faint: #6e6c66;
   --line: rgba(10, 10, 10, 0.14);
   --line-strong: rgba(10, 10, 10, 0.26);
-  --grid-line: rgba(10, 10, 10, 0.07);
+  --star-dim: rgba(10, 10, 10, 0.3);
+  --star-mid: rgba(10, 10, 10, 0.58);
+  --star-bright: #1a1a18;
+  --star-glow: rgba(10, 10, 10, 0.08);
   --dot-halo: rgba(10, 10, 10, 0.12);
   --invert-bg: #0a0a0a;
   --invert-text: #f4f2ed;

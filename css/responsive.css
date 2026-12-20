@@ -233,38 +233,6 @@
     letter-spacing: -0.02em;
   }
 
-  .tech-pill {
-    gap: 6px;
-    padding: 6px 8px 6px 6px;
-    font-size: 8.5px;
-  }
-
-  .pill-index {
-    width: 16px;
-    height: 16px;
-    font-size: 7px;
-  }
-
-  .tech-pill--1 {
-    top: 16%;
-    left: 4%;
-  }
-
-  .tech-pill--2 {
-    top: 29%;
-    right: 3%;
-  }
-
-  .tech-pill--3 {
-    bottom: 24%;
-    left: 3%;
-  }
-
-  .tech-pill--4 {
-    right: 4%;
-    bottom: 19%;
-  }
-
   .crosshair {
     font-size: 11px;
   }
@@ -283,19 +251,6 @@
 
   .crosshair--br {
     right: 16%;
-  }
-
-  .profile-badge {
-    right: 8px;
-    bottom: -20px;
-    gap: 7px;
-    padding: 9px 11px;
-    font-size: 7px;
-  }
-
-  .profile-badge svg {
-    width: 15px;
-    height: 15px;
   }
 
   .stack-grid {
