@@ -191,7 +191,7 @@ The site positions the owner as:
 - **methodical**, with an explicit approach: **Plan → Build → Verify → Document**,
 - **available for collaboration** and open to learning opportunities.
 
-Focus listed on the site: `AI Integration · AI-Powered Development`. Interests: `HITL`, `Agentic Workflows`, `AI Research`.
+Focus listed on the site: `AI Integration`. Interests: `HITL`, `Agentic Workflows`, `AI Research`.
 
 ## 2.3 How the portfolio expresses the brand
 
